@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>KM to Meter Converter</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e3f2fd;
+            text-align: center;
+            margin-top: 100px;
+        }
+
+        .container {
+            background-color: white;
+            width: 350px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0px 5px 15px gray;
+        }
+
+        h2 {
+            color: #0077b6;
+        }
+
+        input {
+            width: 250px;
+            padding: 12px;
+            border: 2px solid #0077b6;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        button {
+            background-color: #0077b6;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #023e8a;
+        }
+
+        h3 {
+            color: green;
+            font-size: 22px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>KM to Meter Converter</h2>
+
+        <input type="number" id="km" placeholder="Enter Kilometers">
+        <br><br>
+
+        <button onclick="convert()">Convert</button>
+
+        <h3 id="result"></h3>
+
+    </div>
+
+    <script>
+        function convert() {
+
+            let km = document.getElementById("km").value;
+
+            let meter = km * 1000;
+
+            document.getElementById("result").innerHTML =
+                "Meters: " + meter;
+
+            console.log(meter);
+        }
+    </script>
+
+</body>
+
+</html>
